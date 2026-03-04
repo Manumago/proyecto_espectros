@@ -1,0 +1,4 @@
+# IGnora la carpeta datos
+* datos
+# Ignora los archivos que terminen en .fits
+* .fits
